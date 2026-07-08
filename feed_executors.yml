@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-07-07T12:00:00+03:00">
+  <shop>
+    <name>МоскваТест — Сертификация</name>
+    <company>МоскваТест</company>
+    <url>https://moscowtest.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Исполнитель</category>
+      <category id="21" parentId="1">Юристы</category>
+    </categories>
+    <sets>
+      <set id="s1">
+        <url>https://moscowtest.ru/catalog</url>
+      </set>
+    </sets>
+    <offers>
+
+      <!-- Certificate001 — 7500 руб -->
+      <offer id="Certificate001">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert001</url>
+        <price from="true">7500.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Оформлю декларацию ТР ТС — под ключ, без лишних походов по инстанциям</description>
+        <sales_notes>Первая консультация бесплатно</sales_notes>
+        <param name="Рейтинг">4.7</param>
+        <param name="Число отзывов">115</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">84</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. 9 лет помогаем производителям и импортёрам оформлять документы для легальных продаж на рынках ЕАЭС.</param>
+        <param name="Другая услуга исполнителя - 1">Сертификат ТР ТС</param>
+        <param name="Другая услуга исполнителя - 2">Отказное письмо</param>
+        <param name="Другая услуга исполнителя - 3">Технические условия (ТУ)</param>
+      </offer>
+
+      <!-- Certificate002 — 25000 руб -->
+      <offer id="Certificate002">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert002</url>
+        <price from="true">25000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Получу сертификат ТР ТС для вашего товара — сопровожу на каждом шаге</description>
+        <sales_notes>Точные сроки на старте, без «примерно»</sales_notes>
+        <param name="Рейтинг">4.8</param>
+        <param name="Число отзывов">61</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">86</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Работаем с серийным производством и разовыми партиями. Напишите — отвечу по стоимости в тот же день.</param>
+        <param name="Другая услуга исполнителя - 1">Декларация ТР ТС</param>
+        <param name="Другая услуга исполнителя - 2">Экспертное заключение</param>
+        <param name="Другая услуга исполнителя - 3">СГР Роспотребнадзора</param>
+      </offer>
+
+      <!-- Certificate003 — 14000 руб -->
+      <offer id="Certificate003">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert003</url>
+        <price from="true">14000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Оформлю добровольный сертификат качества — быстро, от 5 рабочих дней</description>
+        <sales_notes>Расскажу честно: нужен ли он вам</sales_notes>
+        <param name="Рейтинг">4.7</param>
+        <param name="Число отзывов">89</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">85</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Помогает выиграть тендер и выделиться среди конкурентов. Подберу схему сертификации под вашу ситуацию.</param>
+        <param name="Другая услуга исполнителя - 1">Декларация ГОСТ Р</param>
+        <param name="Другая услуга исполнителя - 2">Экспертное заключение</param>
+      </offer>
+
+      <!-- Certificate004 — 12000 руб -->
+      <offer id="Certificate004">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert004</url>
+        <price from="true">12000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Оформлю декларацию ГОСТ Р — разберусь, нужна ли она вам, сделаю под ключ</description>
+        <sales_notes>Пришлите фото товара — скажу что нужно</sales_notes>
+        <param name="Рейтинг">4.7</param>
+        <param name="Число отзывов">97</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">84</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Скажу точно — ГОСТ Р или ТР ТС. Готовый документ в оговорённый срок.</param>
+        <param name="Другая услуга исполнителя - 1">Декларация ТР ТС</param>
+        <param name="Другая услуга исполнителя - 2">Отказное письмо</param>
+      </offer>
+
+      <!-- Certificate005 — 25000 руб -->
+      <offer id="Certificate005">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert005</url>
+        <price from="true">25000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Подготовлю экспертное заключение на товар — от 3 рабочих дней</description>
+        <sales_notes>Для Wildberries, Ozon, тендеров, таможни</sales_notes>
+        <param name="Рейтинг">4.8</param>
+        <param name="Число отзывов">54</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">86</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Знаем нюансы каждой площадки. Работаем с образцами и без — по документации на товар.</param>
+        <param name="Другая услуга исполнителя - 1">Отказное письмо</param>
+        <param name="Другая услуга исполнителя - 2">Сертификат ТР ТС</param>
+      </offer>
+
+      <!-- Certificate006 — 35000 руб -->
+      <offer id="Certificate006">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert006</url>
+        <price from="true">35000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Оформлю свидетельство о госрегистрации (СГР) — полное сопровождение в Роспотребнадзоре</description>
+        <sales_notes>Напишите — скажу нужно ли СГР вашему товару</sales_notes>
+        <param name="Рейтинг">4.8</param>
+        <param name="Число отзывов">41</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">87</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Без СГР не пустят на рынок ЕАЭС. Собираю документы, веду переписку с ведомством, получаю готовый документ.</param>
+        <param name="Другая услуга исполнителя - 1">Регистрация БАД</param>
+        <param name="Другая услуга исполнителя - 2">Разъяснительное письмо Роспотребнадзора</param>
+      </offer>
+
+      <!-- Certificate007 — 100000 руб -->
+      <offer id="Certificate007">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert007</url>
+        <price from="true">100000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Зарегистрирую БАД в Роспотребнадзоре — от досье до свидетельства под ключ</description>
+        <sales_notes>На связи весь срок оформления</sales_notes>
+        <param name="Рейтинг">4.9</param>
+        <param name="Число отзывов">27</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">88</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Работаем с российскими производителями и импортёрами добавок. Дам честный прогноз по срокам и стоимости.</param>
+        <param name="Другая услуга исполнителя - 1">СГР Роспотребнадзора</param>
+        <param name="Другая услуга исполнителя - 2">Разъяснительное письмо Роспотребнадзора</param>
+      </offer>
+
+      <!-- Certificate011 — 5500 руб -->
+      <offer id="Certificate011">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert011</url>
+        <price from="true">5500.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Подготовлю отказное письмо — за 1–2 рабочих дня, для Wildberries, Ozon и тендеров</description>
+        <sales_notes>Напишите товар — через 10 минут скажу можно ли</sales_notes>
+        <param name="Рейтинг">4.7</param>
+        <param name="Число отзывов">115</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">84</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Официальное подтверждение, что ваш товар не требует сертификации. Самая быстрая услуга в нашем каталоге.</param>
+        <param name="Другая услуга исполнителя - 1">Декларация ТР ТС</param>
+        <param name="Другая услуга исполнителя - 2">Экспертное заключение</param>
+        <param name="Другая услуга исполнителя - 3">Декларация ГОСТ Р</param>
+      </offer>
+
+      <!-- Certificate012 — 10000 руб -->
+      <offer id="Certificate012">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert012</url>
+        <price from="true">10000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Разработаю технические условия (ТУ) на вашу продукцию — от черновика до регистрации</description>
+        <sales_notes>Не шаблон — ТУ под ваш конкретный продукт</sales_notes>
+        <param name="Рейтинг">4.7</param>
+        <param name="Число отзывов">103</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">85</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Нужны если производите по собственному рецепту или технологии. Помогу зарегистрировать в ФГИС «Аршин».</param>
+        <param name="Другая услуга исполнителя - 1">Декларация ТР ТС</param>
+        <param name="Другая услуга исполнителя - 2">Паспорт безопасности SDS</param>
+      </offer>
+
+      <!-- Certificate013 — 10000 руб -->
+      <offer id="Certificate013">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert013</url>
+        <price from="true">10000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Составлю паспорт безопасности SDS — по ГОСТ 30333 и REACH, от 3 рабочих дней</description>
+        <sales_notes>Пришлите состав — скажу что понадобится</sales_notes>
+        <param name="Рейтинг">4.7</param>
+        <param name="Число отзывов">78</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">85</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Без паспорта безопасности не выпустят с таможни и не примут на склад. Учту все 16 разделов по стандарту.</param>
+        <param name="Другая услуга исполнителя - 1">Технические условия (ТУ)</param>
+        <param name="Другая услуга исполнителя - 2">Паспорт изделия</param>
+      </offer>
+
+      <!-- Certificate014 — 12000 руб -->
+      <offer id="Certificate014">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert014</url>
+        <price from="true">12000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Подготовлю разъяснительное письмо Роспотребнадзора — официальный ответ ведомства на ваш вопрос</description>
+        <sales_notes>Знаю как сформулировать чтобы не получить отписку</sales_notes>
+        <param name="Рейтинг">4.8</param>
+        <param name="Число отзывов">67</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">85</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Закрывает спорные вопросы раз и навсегда. Срок ответа от ведомства — 30 дней, заявку подам быстро.</param>
+        <param name="Другая услуга исполнителя - 1">СГР Роспотребнадзора</param>
+        <param name="Другая услуга исполнителя - 2">Регистрация БАД</param>
+      </offer>
+
+      <!-- Certificate015 — 10000 руб -->
+      <offer id="Certificate015">
+        <name>МоскваТест</name>
+        <url>https://moscowtest.ru/catalog#cert015</url>
+        <price from="true">10000.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>21</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/tild3264-3563-4961-a436-373262616266/-2025-02-20.jpeg</picture>
+        <description>Разработаю паспорт изделия и обоснование безопасности — под технический регламент ТР ТС</description>
+        <sales_notes>Согласую черновик с вами перед финальной версией</sales_notes>
+        <param name="Рейтинг">4.7</param>
+        <param name="Число отзывов">83</param>
+        <param name="Годы опыта">9</param>
+        <param name="Регион">Москва</param>
+        <param name="Конверсия">84</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Организация">true</param>
+        <param name="Об исполнителе">Центр сертификации МоскваТест. Нужен при сертификации оборудования — без него орган по сертификации не примет заявку. Срок от 5 рабочих дней.</param>
+        <param name="Другая услуга исполнителя - 1">Паспорт безопасности SDS</param>
+        <param name="Другая услуга исполнителя - 2">Технические условия (ТУ)</param>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
